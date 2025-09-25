@@ -1,0 +1,193 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HI\\OneDrive\\M\u00E1y t\u00EDnh\\\u0110\u1ED3 \u00E1n VB\\Quan li ban ca phe\\Quan li ban hang ca phe\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{753B78F7-09A8-4A14-BE63-D6918A90772D}|Quan li ban hang ca phe\\Quan li ban hang ca phe.vbproj|c:\\users\\hi\\onedrive\\m\u00E1y t\u00EDnh\\\u0111\u1ED3 \u00E1n vb\\quan li ban ca phe\\quan li ban hang ca phe\\quan li ban hang ca phe\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{753B78F7-09A8-4A14-BE63-D6918A90772D}|Quan li ban hang ca phe\\Quan li ban hang ca phe.vbproj|solutionrelative:quan li ban hang ca phe\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{753B78F7-09A8-4A14-BE63-D6918A90772D}|Quan li ban hang ca phe\\Quan li ban hang ca phe.vbproj|C:\\Users\\HI\\OneDrive\\M\u00E1y t\u00EDnh\\\u0110\u1ED3 \u00E1n VB\\Quan li ban ca phe\\Quan li ban hang ca phe\\quan li ban hang ca phe\\uccart.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{753B78F7-09A8-4A14-BE63-D6918A90772D}|Quan li ban hang ca phe\\Quan li ban hang ca phe.vbproj|solutionrelative:quan li ban hang ca phe\\uccart.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{753B78F7-09A8-4A14-BE63-D6918A90772D}|Quan li ban hang ca phe\\Quan li ban hang ca phe.vbproj|C:\\Users\\HI\\OneDrive\\M\u00E1y t\u00EDnh\\\u0110\u1ED3 \u00E1n VB\\Quan li ban ca phe\\Quan li ban hang ca phe\\quan li ban hang ca phe\\frmdangnhap.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{753B78F7-09A8-4A14-BE63-D6918A90772D}|Quan li ban hang ca phe\\Quan li ban hang ca phe.vbproj|solutionrelative:quan li ban hang ca phe\\frmdangnhap.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{753B78F7-09A8-4A14-BE63-D6918A90772D}|Quan li ban hang ca phe\\Quan li ban hang ca phe.vbproj|C:\\Users\\HI\\OneDrive\\M\u00E1y t\u00EDnh\\\u0110\u1ED3 \u00E1n VB\\Quan li ban ca phe\\Quan li ban hang ca phe\\quan li ban hang ca phe\\ucmenu.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{753B78F7-09A8-4A14-BE63-D6918A90772D}|Quan li ban hang ca phe\\Quan li ban hang ca phe.vbproj|solutionrelative:quan li ban hang ca phe\\ucmenu.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{753B78F7-09A8-4A14-BE63-D6918A90772D}|Quan li ban hang ca phe\\Quan li ban hang ca phe.vbproj|C:\\Users\\HI\\OneDrive\\M\u00E1y t\u00EDnh\\\u0110\u1ED3 \u00E1n VB\\Quan li ban ca phe\\Quan li ban hang ca phe\\quan li ban hang ca phe\\frmnguyenlieu.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{753B78F7-09A8-4A14-BE63-D6918A90772D}|Quan li ban hang ca phe\\Quan li ban hang ca phe.vbproj|solutionrelative:quan li ban hang ca phe\\frmnguyenlieu.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{753B78F7-09A8-4A14-BE63-D6918A90772D}|Quan li ban hang ca phe\\Quan li ban hang ca phe.vbproj|C:\\Users\\HI\\OneDrive\\M\u00E1y t\u00EDnh\\\u0110\u1ED3 \u00E1n VB\\Quan li ban ca phe\\Quan li ban hang ca phe\\quan li ban hang ca phe\\frmproducts.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{753B78F7-09A8-4A14-BE63-D6918A90772D}|Quan li ban hang ca phe\\Quan li ban hang ca phe.vbproj|solutionrelative:quan li ban hang ca phe\\frmproducts.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{753B78F7-09A8-4A14-BE63-D6918A90772D}|Quan li ban hang ca phe\\Quan li ban hang ca phe.vbproj|C:\\Users\\HI\\OneDrive\\M\u00E1y t\u00EDnh\\\u0110\u1ED3 \u00E1n VB\\Quan li ban ca phe\\Quan li ban hang ca phe\\quan li ban hang ca phe\\frmthemnguyenlieu.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{753B78F7-09A8-4A14-BE63-D6918A90772D}|Quan li ban hang ca phe\\Quan li ban hang ca phe.vbproj|solutionrelative:quan li ban hang ca phe\\frmthemnguyenlieu.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{753B78F7-09A8-4A14-BE63-D6918A90772D}|Quan li ban hang ca phe\\Quan li ban hang ca phe.vbproj|C:\\Users\\HI\\OneDrive\\M\u00E1y t\u00EDnh\\\u0110\u1ED3 \u00E1n VB\\Quan li ban ca phe\\Quan li ban hang ca phe\\quan li ban hang ca phe\\frmlichsubanhang.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{753B78F7-09A8-4A14-BE63-D6918A90772D}|Quan li ban hang ca phe\\Quan li ban hang ca phe.vbproj|solutionrelative:quan li ban hang ca phe\\frmlichsubanhang.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{753B78F7-09A8-4A14-BE63-D6918A90772D}|Quan li ban hang ca phe\\Quan li ban hang ca phe.vbproj|C:\\Users\\HI\\OneDrive\\M\u00E1y t\u00EDnh\\\u0110\u1ED3 \u00E1n VB\\Quan li ban ca phe\\Quan li ban hang ca phe\\quan li ban hang ca phe\\ucmenu.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{753B78F7-09A8-4A14-BE63-D6918A90772D}|Quan li ban hang ca phe\\Quan li ban hang ca phe.vbproj|solutionrelative:quan li ban hang ca phe\\ucmenu.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{753B78F7-09A8-4A14-BE63-D6918A90772D}|Quan li ban hang ca phe\\Quan li ban hang ca phe.vbproj|C:\\Users\\HI\\OneDrive\\M\u00E1y t\u00EDnh\\\u0110\u1ED3 \u00E1n VB\\Quan li ban ca phe\\Quan li ban hang ca phe\\quan li ban hang ca phe\\frmdoimatkhau.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{753B78F7-09A8-4A14-BE63-D6918A90772D}|Quan li ban hang ca phe\\Quan li ban hang ca phe.vbproj|solutionrelative:quan li ban hang ca phe\\frmdoimatkhau.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ucmenu.Designer.vb",
+              "DocumentMoniker": "C:\\Users\\HI\\OneDrive\\M\u00E1y t\u00EDnh\\\u0110\u1ED3 \u00E1n VB\\Quan li ban ca phe\\Quan li ban hang ca phe\\Quan li ban hang ca phe\\ucmenu.Designer.vb",
+              "RelativeDocumentMoniker": "Quan li ban hang ca phe\\ucmenu.Designer.vb",
+              "ToolTip": "C:\\Users\\HI\\OneDrive\\M\u00E1y t\u00EDnh\\\u0110\u1ED3 \u00E1n VB\\Quan li ban ca phe\\Quan li ban hang ca phe\\Quan li ban hang ca phe\\ucmenu.Designer.vb",
+              "RelativeToolTip": "Quan li ban hang ca phe\\ucmenu.Designer.vb",
+              "ViewState": "AgIAAF8BAAAAAAAAAAApwGsBAABlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-08-17T16:00:35.41Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "frmthemnguyenlieu.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\HI\\OneDrive\\M\u00E1y t\u00EDnh\\\u0110\u1ED3 \u00E1n VB\\Quan li ban ca phe\\Quan li ban hang ca phe\\Quan li ban hang ca phe\\frmthemnguyenlieu.vb",
+              "RelativeDocumentMoniker": "Quan li ban hang ca phe\\frmthemnguyenlieu.vb",
+              "ToolTip": "C:\\Users\\HI\\OneDrive\\M\u00E1y t\u00EDnh\\\u0110\u1ED3 \u00E1n VB\\Quan li ban ca phe\\Quan li ban hang ca phe\\Quan li ban hang ca phe\\frmthemnguyenlieu.vb [Design]",
+              "RelativeToolTip": "Quan li ban hang ca phe\\frmthemnguyenlieu.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-08-17T14:29:35.196Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "frmproducts.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\HI\\OneDrive\\M\u00E1y t\u00EDnh\\\u0110\u1ED3 \u00E1n VB\\Quan li ban ca phe\\Quan li ban hang ca phe\\Quan li ban hang ca phe\\frmproducts.vb",
+              "RelativeDocumentMoniker": "Quan li ban hang ca phe\\frmproducts.vb",
+              "ToolTip": "C:\\Users\\HI\\OneDrive\\M\u00E1y t\u00EDnh\\\u0110\u1ED3 \u00E1n VB\\Quan li ban ca phe\\Quan li ban hang ca phe\\Quan li ban hang ca phe\\frmproducts.vb [Design]",
+              "RelativeToolTip": "Quan li ban hang ca phe\\frmproducts.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-08-17T14:29:34.447Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frmnguyenlieu.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\HI\\OneDrive\\M\u00E1y t\u00EDnh\\\u0110\u1ED3 \u00E1n VB\\Quan li ban ca phe\\Quan li ban hang ca phe\\Quan li ban hang ca phe\\frmnguyenlieu.vb",
+              "RelativeDocumentMoniker": "Quan li ban hang ca phe\\frmnguyenlieu.vb",
+              "ToolTip": "C:\\Users\\HI\\OneDrive\\M\u00E1y t\u00EDnh\\\u0110\u1ED3 \u00E1n VB\\Quan li ban ca phe\\Quan li ban hang ca phe\\Quan li ban hang ca phe\\frmnguyenlieu.vb [Design]",
+              "RelativeToolTip": "Quan li ban hang ca phe\\frmnguyenlieu.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-08-17T14:29:29.447Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmdangnhap.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\HI\\OneDrive\\M\u00E1y t\u00EDnh\\\u0110\u1ED3 \u00E1n VB\\Quan li ban ca phe\\Quan li ban hang ca phe\\Quan li ban hang ca phe\\frmdangnhap.vb",
+              "RelativeDocumentMoniker": "Quan li ban hang ca phe\\frmdangnhap.vb",
+              "ToolTip": "C:\\Users\\HI\\OneDrive\\M\u00E1y t\u00EDnh\\\u0110\u1ED3 \u00E1n VB\\Quan li ban ca phe\\Quan li ban hang ca phe\\Quan li ban hang ca phe\\frmdangnhap.vb [Design]",
+              "RelativeToolTip": "Quan li ban hang ca phe\\frmdangnhap.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-08-17T14:29:27.133Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ucmenu.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\HI\\OneDrive\\M\u00E1y t\u00EDnh\\\u0110\u1ED3 \u00E1n VB\\Quan li ban ca phe\\Quan li ban hang ca phe\\Quan li ban hang ca phe\\ucmenu.vb",
+              "RelativeDocumentMoniker": "Quan li ban hang ca phe\\ucmenu.vb",
+              "ToolTip": "C:\\Users\\HI\\OneDrive\\M\u00E1y t\u00EDnh\\\u0110\u1ED3 \u00E1n VB\\Quan li ban ca phe\\Quan li ban hang ca phe\\Quan li ban hang ca phe\\ucmenu.vb [Design]",
+              "RelativeToolTip": "Quan li ban hang ca phe\\ucmenu.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-08-07T08:48:19.794Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "frmlichsubanhang.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\HI\\OneDrive\\M\u00E1y t\u00EDnh\\\u0110\u1ED3 \u00E1n VB\\Quan li ban ca phe\\Quan li ban hang ca phe\\Quan li ban hang ca phe\\frmlichsubanhang.vb",
+              "RelativeDocumentMoniker": "Quan li ban hang ca phe\\frmlichsubanhang.vb",
+              "ToolTip": "C:\\Users\\HI\\OneDrive\\M\u00E1y t\u00EDnh\\\u0110\u1ED3 \u00E1n VB\\Quan li ban ca phe\\Quan li ban hang ca phe\\Quan li ban hang ca phe\\frmlichsubanhang.vb [Design]",
+              "RelativeToolTip": "Quan li ban hang ca phe\\frmlichsubanhang.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-05-22T05:45:08.73Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "frmdoimatkhau.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\HI\\OneDrive\\M\u00E1y t\u00EDnh\\\u0110\u1ED3 \u00E1n VB\\Quan li ban ca phe\\Quan li ban hang ca phe\\Quan li ban hang ca phe\\frmdoimatkhau.vb",
+              "RelativeDocumentMoniker": "Quan li ban hang ca phe\\frmdoimatkhau.vb",
+              "ToolTip": "G:\\OneDrive\\M\u00E1y t\u00EDnh\\B\u00E0i t\u1EADp nh\u00F3m LTTQ\\Quan li ban ca phe\\Quan li ban hang ca phe\\Quan li ban hang ca phe\\frmdoimatkhau.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-05-22T07:32:24.655Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "uccart.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\HI\\OneDrive\\M\u00E1y t\u00EDnh\\\u0110\u1ED3 \u00E1n VB\\Quan li ban ca phe\\Quan li ban hang ca phe\\Quan li ban hang ca phe\\uccart.vb",
+              "RelativeDocumentMoniker": "Quan li ban hang ca phe\\uccart.vb",
+              "ToolTip": "C:\\Users\\HI\\OneDrive\\M\u00E1y t\u00EDnh\\\u0110\u1ED3 \u00E1n VB\\Quan li ban ca phe\\Quan li ban hang ca phe\\Quan li ban hang ca phe\\uccart.vb [Design]",
+              "RelativeToolTip": "Quan li ban hang ca phe\\uccart.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-05-20T07:44:58.767Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\HI\\OneDrive\\M\u00E1y t\u00EDnh\\\u0110\u1ED3 \u00E1n VB\\Quan li ban ca phe\\Quan li ban hang ca phe\\Quan li ban hang ca phe\\Form1.vb",
+              "RelativeDocumentMoniker": "Quan li ban hang ca phe\\Form1.vb",
+              "ToolTip": "C:\\Users\\HI\\OneDrive\\M\u00E1y t\u00EDnh\\\u0110\u1ED3 \u00E1n VB\\Quan li ban ca phe\\Quan li ban hang ca phe\\Quan li ban hang ca phe\\Form1.vb [Design]",
+              "RelativeToolTip": "Quan li ban hang ca phe\\Form1.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-05-20T07:17:46.018Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 9,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

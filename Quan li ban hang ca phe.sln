@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "Quan li ban hang ca phe", "Quan li ban hang ca phe\Quan li ban hang ca phe.vbproj", "{753B78F7-09A8-4A14-BE63-D6918A90772D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{753B78F7-09A8-4A14-BE63-D6918A90772D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{753B78F7-09A8-4A14-BE63-D6918A90772D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{753B78F7-09A8-4A14-BE63-D6918A90772D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{753B78F7-09A8-4A14-BE63-D6918A90772D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E12275A7-AF5F-4285-85F1-25FF8BE656B2}
+	EndGlobalSection
+EndGlobal

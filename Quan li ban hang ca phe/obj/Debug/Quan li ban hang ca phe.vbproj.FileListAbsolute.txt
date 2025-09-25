@@ -1,0 +1,185 @@
+D:\lap trinh tru quan co so va nang cao(BT)\Quan li ban hang ca phe\Quan li ban hang ca phe\bin\Debug\Quan li ban hang ca phe.exe.config
+D:\lap trinh tru quan co so va nang cao(BT)\Quan li ban hang ca phe\Quan li ban hang ca phe\bin\Debug\Quan li ban hang ca phe.exe
+D:\lap trinh tru quan co so va nang cao(BT)\Quan li ban hang ca phe\Quan li ban hang ca phe\bin\Debug\Quan li ban hang ca phe.pdb
+D:\lap trinh tru quan co so va nang cao(BT)\Quan li ban hang ca phe\Quan li ban hang ca phe\bin\Debug\Quan li ban hang ca phe.xml
+D:\lap trinh tru quan co so va nang cao(BT)\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan li ban hang ca phe.vbproj.AssemblyReference.cache
+D:\lap trinh tru quan co so va nang cao(BT)\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.Form1.resources
+D:\lap trinh tru quan co so va nang cao(BT)\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.frmdangnhap.resources
+D:\lap trinh tru quan co so va nang cao(BT)\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.Resources.resources
+D:\lap trinh tru quan co so va nang cao(BT)\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan li ban hang ca phe.vbproj.GenerateResource.cache
+D:\lap trinh tru quan co so va nang cao(BT)\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan li ban hang ca phe.vbproj.CoreCompileInputs.cache
+D:\lap trinh tru quan co so va nang cao(BT)\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan li ban hang ca phe.exe
+D:\lap trinh tru quan co so va nang cao(BT)\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan li ban hang ca phe.xml
+D:\lap trinh tru quan co so va nang cao(BT)\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan li ban hang ca phe.pdb
+D:\lap trinh tru quan co so va nang cao(BT)\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.ucmenu.resources
+D:\lap trinh tru quan co so va nang cao(BT)\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.ucmenucart.resources
+D:\lap trinh tru quan co so va nang cao(BT)\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.uccart.resources
+E:\lap trinh tru quan co so va nang cao\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\bin\Debug\Quan li ban hang ca phe.exe.config
+E:\lap trinh tru quan co so va nang cao\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan li ban hang ca phe.exe
+E:\lap trinh tru quan co so va nang cao\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan li ban hang ca phe.xml
+E:\lap trinh tru quan co so va nang cao\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan li ban hang ca phe.pdb
+E:\lap trinh tru quan co so va nang cao\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\bin\Debug\Quan li ban hang ca phe.exe
+E:\lap trinh tru quan co so va nang cao\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\bin\Debug\Quan li ban hang ca phe.pdb
+E:\lap trinh tru quan co so va nang cao\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\bin\Debug\Quan li ban hang ca phe.xml
+E:\lap trinh tru quan co so va nang cao\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan li ban hang ca phe.vbprojResolveAssemblyReference.cache
+E:\lap trinh tru quan co so va nang cao\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.Form1.resources
+E:\lap trinh tru quan co so va nang cao\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.frmdangnhap.resources
+E:\lap trinh tru quan co so va nang cao\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.Resources.resources
+E:\lap trinh tru quan co so va nang cao\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.uccart.resources
+E:\lap trinh tru quan co so va nang cao\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.ucmenu.resources
+E:\lap trinh tru quan co so va nang cao\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.ucmenucart.resources
+E:\lap trinh tru quan co so va nang cao\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan li ban hang ca phe.vbproj.GenerateResource.Cache
+D:\lap trinh tru quan co so va nang cao\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\bin\Debug\Quan li ban hang ca phe.exe.config
+D:\lap trinh tru quan co so va nang cao\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan li ban hang ca phe.exe
+D:\lap trinh tru quan co so va nang cao\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan li ban hang ca phe.xml
+D:\lap trinh tru quan co so va nang cao\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan li ban hang ca phe.pdb
+D:\lap trinh tru quan co so va nang cao\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\bin\Debug\Quan li ban hang ca phe.exe
+D:\lap trinh tru quan co so va nang cao\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\bin\Debug\Quan li ban hang ca phe.pdb
+D:\lap trinh tru quan co so va nang cao\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\bin\Debug\Quan li ban hang ca phe.xml
+D:\lap trinh tru quan co so va nang cao\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan li ban hang ca phe.vbprojResolveAssemblyReference.cache
+D:\lap trinh tru quan co so va nang cao\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.Form1.resources
+D:\lap trinh tru quan co so va nang cao\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.frmdangnhap.resources
+D:\lap trinh tru quan co so va nang cao\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.Resources.resources
+D:\lap trinh tru quan co so va nang cao\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.uccart.resources
+D:\lap trinh tru quan co so va nang cao\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.ucmenu.resources
+D:\lap trinh tru quan co so va nang cao\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.ucmenucart.resources
+D:\lap trinh tru quan co so va nang cao\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan li ban hang ca phe.vbproj.GenerateResource.Cache
+G:\lap trinh tru quan co so va nang cao\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\bin\Debug\Quan li ban hang ca phe.exe.config
+G:\lap trinh tru quan co so va nang cao\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\bin\Debug\Quan li ban hang ca phe.exe
+G:\lap trinh tru quan co so va nang cao\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\bin\Debug\Quan li ban hang ca phe.pdb
+G:\lap trinh tru quan co so va nang cao\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\bin\Debug\Quan li ban hang ca phe.xml
+G:\lap trinh tru quan co so va nang cao\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan li ban hang ca phe.vbproj.AssemblyReference.cache
+G:\lap trinh tru quan co so va nang cao\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.Form1.resources
+G:\lap trinh tru quan co so va nang cao\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.frmdangnhap.resources
+G:\lap trinh tru quan co so va nang cao\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.Resources.resources
+G:\lap trinh tru quan co so va nang cao\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.uccart.resources
+G:\lap trinh tru quan co so va nang cao\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.ucmenu.resources
+G:\lap trinh tru quan co so va nang cao\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.ucmenucart.resources
+G:\lap trinh tru quan co so va nang cao\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan li ban hang ca phe.vbproj.GenerateResource.cache
+G:\lap trinh tru quan co so va nang cao\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan li ban hang ca phe.vbproj.CoreCompileInputs.cache
+G:\lap trinh tru quan co so va nang cao\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan li ban hang ca phe.exe
+G:\lap trinh tru quan co so va nang cao\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan li ban hang ca phe.xml
+G:\lap trinh tru quan co so va nang cao\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan li ban hang ca phe.pdb
+D:\lap trinh tru quan co so va nang cao(BT)\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan li ban hang ca phe.vbproj.AssemblyReference.cache
+D:\lap trinh tru quan co so va nang cao(BT)\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.Form1.resources
+D:\lap trinh tru quan co so va nang cao(BT)\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.frmdangnhap.resources
+D:\lap trinh tru quan co so va nang cao(BT)\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.frmthemnguyenlieu.resources
+D:\lap trinh tru quan co so va nang cao(BT)\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.Resources.resources
+D:\lap trinh tru quan co so va nang cao(BT)\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.uccart.resources
+D:\lap trinh tru quan co so va nang cao(BT)\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.ucmenu.resources
+D:\lap trinh tru quan co so va nang cao(BT)\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan li ban hang ca phe.vbproj.GenerateResource.cache
+D:\lap trinh tru quan co so va nang cao(BT)\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan li ban hang ca phe.vbproj.CoreCompileInputs.cache
+D:\lap trinh tru quan co so va nang cao(BT)\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\bin\Debug\Quan li ban hang ca phe.exe.config
+D:\lap trinh tru quan co so va nang cao(BT)\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\bin\Debug\Quan li ban hang ca phe.exe
+D:\lap trinh tru quan co so va nang cao(BT)\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\bin\Debug\Quan li ban hang ca phe.pdb
+D:\lap trinh tru quan co so va nang cao(BT)\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\bin\Debug\Quan li ban hang ca phe.xml
+D:\lap trinh tru quan co so va nang cao(BT)\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan li ban hang ca phe.exe
+D:\lap trinh tru quan co so va nang cao(BT)\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan li ban hang ca phe.xml
+D:\lap trinh tru quan co so va nang cao(BT)\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan li ban hang ca phe.pdb
+D:\lap trinh tru quan co so va nang cao(BT)\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.frmnguyenlieu.resources
+D:\lap trinh tru quan co so va nang cao(BT)\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.frmproducts.resources
+D:\lap trinh tru quan co so va nang cao(BT)\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.frmdoimatkhau.resources
+E:\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\bin\Debug\Quan li ban hang ca phe.exe.config
+E:\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\bin\Debug\Quan li ban hang ca phe.exe
+E:\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\bin\Debug\Quan li ban hang ca phe.pdb
+E:\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\bin\Debug\Quan li ban hang ca phe.xml
+E:\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan li ban hang ca phe.vbproj.AssemblyReference.cache
+E:\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.Form1.resources
+E:\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.frmdangnhap.resources
+E:\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.frmdoimatkhau.resources
+E:\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.frmnguyenlieu.resources
+E:\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.frmproducts.resources
+E:\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.frmthemnguyenlieu.resources
+E:\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.Resources.resources
+E:\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.uccart.resources
+E:\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.ucmenu.resources
+E:\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan li ban hang ca phe.vbproj.GenerateResource.cache
+E:\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan li ban hang ca phe.vbproj.CoreCompileInputs.cache
+E:\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan li ban hang ca phe.exe
+E:\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan li ban hang ca phe.xml
+E:\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan li ban hang ca phe.pdb
+C:\Users\Admin\OneDrive\Máy tính\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\bin\Debug\Quan li ban hang ca phe.exe.config
+C:\Users\Admin\OneDrive\Máy tính\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\bin\Debug\Quan li ban hang ca phe.exe
+C:\Users\Admin\OneDrive\Máy tính\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\bin\Debug\Quan li ban hang ca phe.pdb
+C:\Users\Admin\OneDrive\Máy tính\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\bin\Debug\Quan li ban hang ca phe.xml
+C:\Users\Admin\OneDrive\Máy tính\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan li ban hang ca phe.vbproj.AssemblyReference.cache
+C:\Users\Admin\OneDrive\Máy tính\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.Form1.resources
+C:\Users\Admin\OneDrive\Máy tính\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.frmdangnhap.resources
+C:\Users\Admin\OneDrive\Máy tính\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.frmdoimatkhau.resources
+C:\Users\Admin\OneDrive\Máy tính\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.frmnguyenlieu.resources
+C:\Users\Admin\OneDrive\Máy tính\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.frmproducts.resources
+C:\Users\Admin\OneDrive\Máy tính\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.frmthemnguyenlieu.resources
+C:\Users\Admin\OneDrive\Máy tính\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.Resources.resources
+C:\Users\Admin\OneDrive\Máy tính\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.uccart.resources
+C:\Users\Admin\OneDrive\Máy tính\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.ucmenu.resources
+C:\Users\Admin\OneDrive\Máy tính\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan li ban hang ca phe.vbproj.GenerateResource.cache
+C:\Users\Admin\OneDrive\Máy tính\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan li ban hang ca phe.vbproj.CoreCompileInputs.cache
+C:\Users\Admin\OneDrive\Máy tính\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan li ban hang ca phe.exe
+C:\Users\Admin\OneDrive\Máy tính\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan li ban hang ca phe.xml
+C:\Users\Admin\OneDrive\Máy tính\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan li ban hang ca phe.pdb
+G:\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\bin\Debug\Quan li ban hang ca phe.exe.config
+G:\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\bin\Debug\Quan li ban hang ca phe.exe
+G:\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\bin\Debug\Quan li ban hang ca phe.pdb
+G:\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\bin\Debug\Quan li ban hang ca phe.xml
+G:\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan li ban hang ca phe.vbproj.AssemblyReference.cache
+G:\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.Form1.resources
+G:\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.frmdangnhap.resources
+G:\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.frmdoimatkhau.resources
+G:\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.frmnguyenlieu.resources
+G:\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.frmproducts.resources
+G:\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.frmthemnguyenlieu.resources
+G:\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.Resources.resources
+G:\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.uccart.resources
+G:\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.ucmenu.resources
+G:\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan li ban hang ca phe.vbproj.GenerateResource.cache
+G:\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan li ban hang ca phe.vbproj.CoreCompileInputs.cache
+G:\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan li ban hang ca phe.exe
+G:\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan li ban hang ca phe.xml
+G:\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan li ban hang ca phe.pdb
+G:\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.frmlichsubanhang.resources
+C:\Users\Admin\Desktop\Bài tập nhóm LTTQ\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan li ban hang ca phe.vbproj.AssemblyReference.cache
+C:\Users\Admin\Desktop\Bài tập nhóm LTTQ\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan li ban hang ca phe.exe
+C:\Users\Admin\Desktop\Bài tập nhóm LTTQ\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan li ban hang ca phe.xml
+C:\Users\Admin\Desktop\Bài tập nhóm LTTQ\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan li ban hang ca phe.pdb
+G:\OneDrive\Máy tính\Bài tập nhóm LTTQ\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan li ban hang ca phe.vbproj.AssemblyReference.cache
+G:\OneDrive\Máy tính\Bài tập nhóm LTTQ\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan li ban hang ca phe.exe.config
+G:\OneDrive\Máy tính\Bài tập nhóm LTTQ\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.Form1.resources
+G:\OneDrive\Máy tính\Bài tập nhóm LTTQ\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.frmdangnhap.resources
+G:\OneDrive\Máy tính\Bài tập nhóm LTTQ\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.frmdoimatkhau.resources
+G:\OneDrive\Máy tính\Bài tập nhóm LTTQ\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.frmlichsubanhang.resources
+G:\OneDrive\Máy tính\Bài tập nhóm LTTQ\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.frmnguyenlieu.resources
+G:\OneDrive\Máy tính\Bài tập nhóm LTTQ\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.frmproducts.resources
+G:\OneDrive\Máy tính\Bài tập nhóm LTTQ\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.frmthemnguyenlieu.resources
+G:\OneDrive\Máy tính\Bài tập nhóm LTTQ\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.uccart.resources
+G:\OneDrive\Máy tính\Bài tập nhóm LTTQ\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.ucmenu.resources
+G:\OneDrive\Máy tính\Bài tập nhóm LTTQ\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan li ban hang ca phe.vbproj.GenerateResource.cache
+G:\OneDrive\Máy tính\Bài tập nhóm LTTQ\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan li ban hang ca phe.exe
+G:\OneDrive\Máy tính\Bài tập nhóm LTTQ\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan li ban hang ca phe.xml
+G:\OneDrive\Máy tính\Bài tập nhóm LTTQ\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan li ban hang ca phe.pdb
+G:\OneDrive\Máy tính\Bài tập nhóm LTTQ\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.Resources.resources
+G:\OneDrive\Máy tính\Bài tập nhóm LTTQ\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan li ban hang ca phe.vbproj.CoreCompileInputs.cache
+G:\OneDrive\Máy tính\Bài tập nhóm LTTQ\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\bin\Debug\Quan li ban hang ca phe.exe.config
+G:\OneDrive\Máy tính\Bài tập nhóm LTTQ\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\bin\Debug\Quan li ban hang ca phe.exe
+G:\OneDrive\Máy tính\Bài tập nhóm LTTQ\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\bin\Debug\Quan li ban hang ca phe.pdb
+G:\OneDrive\Máy tính\Bài tập nhóm LTTQ\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\bin\Debug\Quan li ban hang ca phe.xml
+G:\OneDrive\Máy tính\Đồ án VB\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\bin\Debug\Quan li ban hang ca phe.exe.config
+G:\OneDrive\Máy tính\Đồ án VB\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\bin\Debug\Quan li ban hang ca phe.exe
+G:\OneDrive\Máy tính\Đồ án VB\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\bin\Debug\Quan li ban hang ca phe.pdb
+G:\OneDrive\Máy tính\Đồ án VB\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\bin\Debug\Quan li ban hang ca phe.xml
+G:\OneDrive\Máy tính\Đồ án VB\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan li ban hang ca phe.vbproj.AssemblyReference.cache
+G:\OneDrive\Máy tính\Đồ án VB\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan li ban hang ca phe.exe.config
+G:\OneDrive\Máy tính\Đồ án VB\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.Form1.resources
+G:\OneDrive\Máy tính\Đồ án VB\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.frmdangnhap.resources
+G:\OneDrive\Máy tính\Đồ án VB\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.frmdoimatkhau.resources
+G:\OneDrive\Máy tính\Đồ án VB\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.frmlichsubanhang.resources
+G:\OneDrive\Máy tính\Đồ án VB\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.frmnguyenlieu.resources
+G:\OneDrive\Máy tính\Đồ án VB\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.frmproducts.resources
+G:\OneDrive\Máy tính\Đồ án VB\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.frmthemnguyenlieu.resources
+G:\OneDrive\Máy tính\Đồ án VB\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.Resources.resources
+G:\OneDrive\Máy tính\Đồ án VB\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.uccart.resources
+G:\OneDrive\Máy tính\Đồ án VB\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan_li_ban_hang_ca_phe.ucmenu.resources
+G:\OneDrive\Máy tính\Đồ án VB\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan li ban hang ca phe.vbproj.GenerateResource.cache
+G:\OneDrive\Máy tính\Đồ án VB\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan li ban hang ca phe.vbproj.CoreCompileInputs.cache
+G:\OneDrive\Máy tính\Đồ án VB\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan li ban hang ca phe.exe
+G:\OneDrive\Máy tính\Đồ án VB\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan li ban hang ca phe.xml
+G:\OneDrive\Máy tính\Đồ án VB\Quan li ban ca phe\Quan li ban hang ca phe\Quan li ban hang ca phe\obj\Debug\Quan li ban hang ca phe.pdb

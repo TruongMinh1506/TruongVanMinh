@@ -1,0 +1,176 @@
+﻿<?xml version="1.0"?>
+<doc>
+<assembly>
+<name>
+Quan li ban hang ca phe
+</name>
+</assembly>
+<members>
+<member name="T:Quan_li_ban_hang_ca_phe.My.Resources.Resources">
+<summary>
+  A strongly-typed resource class, for looking up localized strings, etc.
+</summary>
+</member>
+<member name="P:Quan_li_ban_hang_ca_phe.My.Resources.Resources.ResourceManager">
+<summary>
+  Returns the cached ResourceManager instance used by this class.
+</summary>
+</member>
+<member name="P:Quan_li_ban_hang_ca_phe.My.Resources.Resources.Culture">
+<summary>
+  Overrides the current thread's CurrentUICulture property for all
+  resource lookups using this strongly typed resource class.
+</summary>
+</member>
+<member name="P:Quan_li_ban_hang_ca_phe.My.Resources.Resources._20240925_pVV0CT1L">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Quan_li_ban_hang_ca_phe.My.Resources.Resources._3d_magnifier">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Quan_li_ban_hang_ca_phe.My.Resources.Resources._3d_magnifier1">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Quan_li_ban_hang_ca_phe.My.Resources.Resources._Exit">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Quan_li_ban_hang_ca_phe.My.Resources.Resources.account">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Quan_li_ban_hang_ca_phe.My.Resources.Resources.ameriato">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Quan_li_ban_hang_ca_phe.My.Resources.Resources.butterfly__2_">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Quan_li_ban_hang_ca_phe.My.Resources.Resources.butterfly__3_">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Quan_li_ban_hang_ca_phe.My.Resources.Resources.butterfly__4_">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Quan_li_ban_hang_ca_phe.My.Resources.Resources.cà_phê_đen">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Quan_li_ban_hang_ca_phe.My.Resources.Resources.cach_chup_hinh_ly_cafe_dep_09">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Quan_li_ban_hang_ca_phe.My.Resources.Resources.cafe">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Quan_li_ban_hang_ca_phe.My.Resources.Resources.cafe_milk">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Quan_li_ban_hang_ca_phe.My.Resources.Resources.cappuccino">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Quan_li_ban_hang_ca_phe.My.Resources.Resources.cappuchino">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Quan_li_ban_hang_ca_phe.My.Resources.Resources.coffee_bag">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Quan_li_ban_hang_ca_phe.My.Resources.Resources.financial_statement">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Quan_li_ban_hang_ca_phe.My.Resources.Resources.ghj_8jgpWq">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Quan_li_ban_hang_ca_phe.My.Resources.Resources.ghj_t07H8J">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Quan_li_ban_hang_ca_phe.My.Resources.Resources.Itzikgur_My_Seven_Graphics_Painting_256">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Quan_li_ban_hang_ca_phe.My.Resources.Resources.latte_art">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Quan_li_ban_hang_ca_phe.My.Resources.Resources.Mkho_Christmas_Ribbon_Blue_256">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Quan_li_ban_hang_ca_phe.My.Resources.Resources.Mkho_Christmas_Ribbon_Red_256">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Quan_li_ban_hang_ca_phe.My.Resources.Resources.quan_cafe_ngon_view_dep_ton_that_thuyet3_768x768">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Quan_li_ban_hang_ca_phe.My.Resources.Resources.receipt">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Quan_li_ban_hang_ca_phe.My.Resources.Resources.Screenshot_2025_05_18_203924">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Quan_li_ban_hang_ca_phe.My.Resources.Resources.Screenshot_2025_05_18_204144">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Quan_li_ban_hang_ca_phe.My.Resources.Resources.smoothies">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Quan_li_ban_hang_ca_phe.My.Resources.Resources.summer">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Quan_li_ban_hang_ca_phe.My.Resources.Resources.summer__1_">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+</members>
+</doc>
